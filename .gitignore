@@ -11,3 +11,7 @@ next-env.d.ts
 !public/samples/*.log
 
 .claude/
+
+# Written again by "next dev" each time
+AGENTS.md
+CLAUDE.md
