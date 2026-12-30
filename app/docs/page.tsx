@@ -14,7 +14,7 @@ export default function Docs() {
       <SiteHeader><nav aria-label="Main"><Link href="/login">Sign in</Link></nav></SiteHeader>
       <main className="narrow docs">
         <h1>{PROJECT.name} documentation</h1>
-        <p>Team: {PROJECT.team}{PROJECT.repo && <> · <a href={PROJECT.repo}>Source code</a></>}</p>
+        <p>Team: <b>{PROJECT.teamName}</b> ({PROJECT.team}){PROJECT.repo && <> · <a href={PROJECT.repo}>Source code</a></>}</p>
 
         <h2 id="overview">Overview</h2>
         <p><b>Domain C, SDG 17, UN target 17.17:</b> encourage effective public, public-private and civil society partnerships.</p>

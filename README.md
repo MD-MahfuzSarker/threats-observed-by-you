@@ -2,10 +2,11 @@
 
 Organizations in Bangladesh share cyber threats anonymously and get ready-made firewall rules.
 
+- **Team:** #404 Brain not found $
 - **Event:** SEU CS Spark 2026 Hackathon, Round 1
 - **Domain:** C, SDG 17 (Partnerships for the Goals), **UN target 17.17**
 - **Users:** hospitals, universities, FinTech companies and small businesses
-- **Live app:** _add your Vercel link_
+- **Live app:** https://threats-observed-by-you.vercel.app
 - **Demo video:** _add your link_
 
 ## The problem
@@ -80,7 +81,10 @@ Every starting organization, threat, log and chart is made up. IP addresses come
 ## Third-party and AI disclosure
 
 - **Generative AI:** Claude Code (Anthropic) wrote the application code, tests, sample data, Bangla advice text and documentation. AI chat tools also helped to develop the idea.
-- **Team:** _describe what each team member did. Update `lib/project.ts` too, because it appears on `/docs`._
+- **Team:**
+  - Digonto Roy Topu is responsible for the problem research, testing the scanner and sharing steps, and the video's opening and problem section.
+  - MD Mahfuz Sarker Mahi is responsible for GitHub, the Vercel deployment and database, testing the verifier and admin steps, and the video's live demo.
+  - Jihad Hasan is responsible for testing the firewall rules, Bangla advice and mobile view, reviewing the docs, and the video's impact section and editing.
 - **Libraries:** Next.js, React, node-postgres (pg), PGlite, Zod, Lucide icons, TypeScript, Vitest. Exact versions are in `package-lock.json`.
 - **Font:** Hind Siliguri (Google Fonts). **Reference:** MITRE ATT&CK technique numbers.
 
