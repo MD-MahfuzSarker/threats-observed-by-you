@@ -1,6 +1,7 @@
 /** Team details shown on /docs. */
 export const PROJECT = {
   name: "TOY",
+  fullName: "Threats Observed by You",
   tagline: "One attacked, everyone protected.",
   teamName: "#404 Brain not found $",
   team: "Digonto Roy Topu, MD Mahfuz Sarker Mahi and Jihad Hasan",

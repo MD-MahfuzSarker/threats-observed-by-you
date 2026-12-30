@@ -8,8 +8,8 @@ import "./globals.css";
 const font = Hind_Siliguri({ subsets: ["latin", "bengali"], weight: ["400", "500", "600", "700"], variable: "--font" });
 
 export const metadata: Metadata = {
-  title: { default: "TOY", template: "%s · TOY" },
-  description: "Organizations in Bangladesh share cyber threats anonymously and get ready-made firewall rules.",
+  title: { default: "TOY: Threats Observed by You", template: "%s · TOY" },
+  description: "TOY (Threats Observed by You) lets organizations in Bangladesh share cyber threats anonymously and get ready-made firewall rules.",
 };
 
 export default async function RootLayout({ children }: { children: ReactNode }) {

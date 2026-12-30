@@ -12,7 +12,7 @@ export default function Home() {
           <h1>When one organization is attacked, warn the rest.</h1>
           <p className="bn" lang="bn">একটি প্রতিষ্ঠান আক্রান্ত হলে বাকিরা যেন আগেই সতর্ক হতে পারে।</p>
           <p>
-            Many organizations stay quiet about cyber attacks to protect their name. TOY lets hospitals, universities,
+            Many organizations stay quiet about cyber attacks to protect their name. TOY (Threats Observed by You) lets hospitals, universities,
             shops and FinTech companies share the attacker&apos;s address without telling partners who was attacked. Every partner
             can then block it with a ready-made firewall rule.
           </p>

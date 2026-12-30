@@ -13,13 +13,13 @@ export default function Docs() {
     <>
       <SiteHeader><nav aria-label="Main"><Link href="/login">Sign in</Link></nav></SiteHeader>
       <main className="narrow docs">
-        <h1>{PROJECT.name} documentation</h1>
+        <h1>{PROJECT.name}: {PROJECT.fullName}</h1>
         <p>Team: <b>{PROJECT.teamName}</b> ({PROJECT.team}){PROJECT.repo && <> · <a href={PROJECT.repo}>Source code</a></>}</p>
 
         <h2 id="overview">Overview</h2>
         <p><b>Domain C, SDG 17, UN target 17.17:</b> encourage effective public, public-private and civil society partnerships.</p>
         <p><b>Who has the problem:</b> hospitals, universities, FinTech companies and small shops in Bangladesh. An organization that is attacked may stay quiet to protect its name, so others do not learn about the same attacker in time.</p>
-        <p><b>What the app does:</b> an analyst scans a server log, shares the attacker&apos;s address without the organization&apos;s name, a verifier approves it, and every partner can download a firewall rule that blocks it.</p>
+        <p><b>What the app does:</b> TOY stands for {PROJECT.fullName}. An analyst scans a server log, shares the attacker&apos;s address without the organization&apos;s name, a verifier approves it, and every partner can download a firewall rule that blocks it.</p>
 
         <h2 id="logins">Demo logins</h2>
         <p>The <Link href="/login">sign-in page</Link> also has a one-click button for each role.</p>
@@ -69,13 +69,14 @@ export default function Docs() {
         <h2 id="setup">System setup</h2>
         <p>You need Node.js 22.18 or newer. No database is needed on your own computer.</p>
         <pre>{"npm ci\nnpm run dev        # open http://localhost:3000\nnpm test           # run the automated tests\nnpm run typecheck"}</pre>
-        <p>In production the app runs on Vercel with a Postgres database. The README has the full steps.</p>
+        <p>In production the app runs on Vercel with a Neon Postgres database. The README has the full steps.</p>
 
         <h2 id="disclosure">Third-party and AI disclosure</h2>
         <ul>
           <li><b>Generative AI:</b> Claude Code (Anthropic) wrote the application code, tests, sample data, Bangla advice text and documentation. AI chat tools also helped to develop the idea.</li>
           {PROJECT.teamWork.map((w) => <li key={w}><b>Team:</b> {w}</li>)}
           <li><b>Libraries:</b> Next.js, React, node-postgres (pg), PGlite, Zod, Lucide icons, TypeScript and Vitest.</li>
+          <li><b>Hosting services:</b> Vercel runs the app and Neon hosts the Postgres database. GitHub stores the source code.</li>
           <li><b>Font:</b> Hind Siliguri, from Google Fonts.</li>
           <li><b>Reference:</b> attack technique numbers come from MITRE ATT&amp;CK. No outside dataset or AI service is used while the app runs.</li>
         </ul>

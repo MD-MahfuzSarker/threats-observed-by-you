@@ -1,6 +1,6 @@
-# TOY
+# TOY: Threats Observed by You
 
-Organizations in Bangladesh share cyber threats anonymously and get ready-made firewall rules.
+TOY (Threats Observed by You) lets organizations in Bangladesh share cyber threats anonymously and get ready-made firewall rules.
 
 - **Team:** #404 Brain not found $
 - **Event:** SEU CS Spark 2026 Hackathon, Round 1
@@ -86,6 +86,7 @@ Every starting organization, threat, log and chart is made up. IP addresses come
   - MD Mahfuz Sarker Mahi is responsible for GitHub, the Vercel deployment and database, testing the verifier and admin steps, and the video's live demo.
   - Jihad Hasan is responsible for testing the firewall rules, Bangla advice and mobile view, reviewing the docs, and the video's impact section and editing.
 - **Libraries:** Next.js, React, node-postgres (pg), PGlite, Zod, Lucide icons, TypeScript, Vitest. Exact versions are in `package-lock.json`.
+- **Hosting services:** Vercel runs the app and Neon hosts the Postgres database. GitHub stores the source code.
 - **Font:** Hind Siliguri (Google Fonts). **Reference:** MITRE ATT&CK technique numbers.
 
 ## Known limitations
