@@ -82,8 +82,8 @@ Every starting organization, threat, log and chart is made up. IP addresses come
 
 - **Generative AI:** Claude Code (Anthropic) wrote the application code, tests, sample data, Bangla advice text and documentation. AI chat tools also helped to develop the idea.
 - **Team:**
-  - Digonto Roy Topu is responsible for the problem research, testing the scanner and sharing steps, and the video's opening and problem section.
-  - MD Mahfuz Sarker Mahi is responsible for GitHub, the Vercel deployment and database, testing the verifier and admin steps, and the video's live demo.
+  - Digonto Roy Topu is responsible for the problem research, testing the scanner and sharing steps, and the video's opening and problem section and the video's live demo.
+  - MD Mahfuz Sarker Mahi is responsible for GitHub, the Vercel deployment and database, testing the verifier and admin steps.
   - Jihad Hasan is responsible for testing the firewall rules, Bangla advice and mobile view, reviewing the docs, and the video's impact section and editing.
 - **Libraries:** Next.js, React, node-postgres (pg), PGlite, Zod, Lucide icons, TypeScript, Vitest. Exact versions are in `package-lock.json`.
 - **Hosting services:** Vercel runs the app and Neon hosts the Postgres database. GitHub stores the source code.
